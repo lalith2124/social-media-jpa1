@@ -27,25 +27,45 @@ A simple Spring Boot application demonstrating advanced JPA entity relationships
 ## 📌 Project Structure
 
 com.social.media
+
 │
+
 ├── controllers
+
 │ └── SocialController
+
 │
+
 ├── models
+
 │ ├── SocialUser
+
 │ ├── SocialProfile
+
 │ ├── Post
+
 │ └── SocialGroup
+
 │
+
 ├── repositories
+
 │ ├── SocialUserRepository
+
 │ ├── SocialProfileRepository
+
 │ ├── PostRepository
+
 │ └── SocialGroupRepository
+
 │
+
 ├── services
+
 │ └── SocialService
+
 │
+
 └── DataInitializer
 
 
